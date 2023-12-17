@@ -9,54 +9,70 @@ Make sure you have the following programs installed before getting started:
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
-## Installation Steps :clipboard:
-
-1. *Install Maven:*
+Install the following resources:
+1. *Install Maven:* (v3.9.6)
    - Download Maven from [the official website](https://maven.apache.org/download.cgi).
    - Add the /bin folder to your system's PATH.
 
-2. *Install Node and npm:*
+2. *Install Node and npm:* (v18.18.0)
    - Install Node.js and npm from [the official website](https://nodejs.org/).
 
 3. *Install Docker:*
    - Follow the instructions in [the official documentation](https://docs.docker.com/get-docker/) to install Docker.
    - Installing Docker Desktop might be useful.
 
-4. *Install Java and JDK:*
+4. *Install Java and JDK:* (java 21.0.1, jdk-21)
    - Download and install Java and JDK from [Oracle](https://www.oracle.com/java/technologies/javase-downloads.html).
 
-5. *Install Kotlin:*
+5. *Install Kotlin:* (usually is installed with intellij)
    - Follow the instructions in the [official Kotlin documentation](https://kotlinlang.org/docs/tutorials/command-line.html) to install Kotlin.
 
-6. *Install Go:*
+6. *Install Go:* (go1.21.5)
    - Follow the instructions in [the official Go documentation](https://golang.org/doc/install) to install Go.
 
-7. *Clone Repositories:*
-   - Clone all the repositories from this project
+## Installation Steps :clipboard:
 
-8. *Open Development Environment:*
-   - Open Visual Studio Code and load the "front" and "infra" projects into a workspace.
-   - Open IntelliJ IDEA and add the other projects as modules.
+1. *Clone Repositories:*
+   - Clone all the repositories from this project, respect directory structure:
+      ```sh           
+      git clone https://github.com/AngoraSix/build.parent-pom.kotlin.git parent-poms/parent-pom-kotlin         
+      git clone https://github.com/AngoraSix/build.parent-pom.spring-java.git parent-poms/parent-pom-spring-java   
+      git clone https://github.com/AngoraSix/build.parent-pom.spring-kotlin.git parent-poms/parent-pom-spring-kotlin
+      git clone https://github.com/AngoraSix/commons.core.git LIBRARIES/commons/commons.core
+      git clone https://github.com/AngoraSix/infra.git infra                           
+      git clone https://github.com/AngoraSix/front.AindaNow.git front
+      git clone https://github.com/AngoraSix/projects.core.git projects/core         
+      git clone https://github.com/AngoraSix/projects.presentations projects/presentations          
+      git clone https://github.com/AngoraSix/clubs.git clubs                       
+      git clone https://github.com/AngoraSix/contributors.git contributors
+      git clone https://github.com/AngoraSix/gateway.git gateway
+      git clone https://github.com/AngoraSix/media.git media
+      ```
 
-9. *Create JAR Files:*
+2. *Open Development Environment:*
+   - Open Visual Studio Code and load the "front" and "infra" projects into a new workspace.
+   - Open IntelliJ IDEA and add the other projects as modules into a new project.
+
+3. *Create JAR Files:*
    - From the root of each module, "clubs," "contributors," and "gateway," run the following command to build the .jar file:
-     ```bash
+     ```sh
      mvn package
      ```
 
-10. *Add .env File:*
-    - Add the .env file to the "infra" folder.
+4. *Add .env File:*
+    - Add the .env file to the "infra" directory.
 
-11. *Configure Docker-Compose:*
+5. *Configure Docker-Compose:*
     - Comment out the "platform" line in the docker-compose.yml file if you are not using an ARM processor on your PC.
+    - Comment line: A6_CONTRIBUTORS_AUTHZ_CLIENT_SECRET: ${A6_INFRA_A6_CONTRIBUTORS_AUTHZ_CLIENT_SECRET}
 
-12. *Run Docker-Compose:*
+6. *Run Docker-Compose:*
     - Execute the following commands to build and run the Docker containers:
-      ```bash
+      ```sh
       docker-compose build
       docker-compose up
       ```
       
     - Note that this process may take some time.
 
-All set! The project should now be up and running in your development environment.
+:star2: All set! The project should now be up and running in your development environment. You should be able to access the web application on http://localhost:9090 .
