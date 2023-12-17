@@ -51,7 +51,7 @@ Install the following resources:
 
 2. *Open Development Environment:*
    - Open Visual Studio Code and load the "front" and "infra" projects into a new workspace.
-   - Open IntelliJ IDEA and add the other projects as modules into a new project.
+   - Open IntelliJ IDEA and add the other projects as modules into a new project. (file->new->module from existing sources-> maven)
 
 3. *Create JAR Files:*
    - From the root of each module, "clubs," "contributors," and "gateway," run the following command to build the .jar file:
