@@ -21,7 +21,7 @@ Install the following resources:
    - Follow the instructions in [the official documentation](https://docs.docker.com/get-docker/) to install Docker.
    - Installing Docker Desktop might be useful.
 
-4. *Install Java and JDK:* (java 21.0.1, jdk-21)
+4. *Install Java and JDK:* (jdk-21)
    - Download and install Java and JDK from [Oracle](https://www.oracle.com/java/technologies/javase-downloads.html).
 
 5. *Install Kotlin:* (usually is installed with intellij)
