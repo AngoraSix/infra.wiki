@@ -17,7 +17,7 @@ Install the following resources:
 2. *Install Node and npm:* (v18.18.0)
    - Install Node.js and npm from [the official website](https://nodejs.org/).
 
-3. *Install Docker:*
+3. *Install Docker and docker-compose:*
    - Follow the instructions in [the official documentation](https://docs.docker.com/get-docker/) to install Docker.
    - Installing Docker Desktop might be useful.
 
