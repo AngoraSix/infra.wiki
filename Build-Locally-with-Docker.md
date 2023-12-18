@@ -66,7 +66,7 @@ Install the following resources:
     - Comment out the "platform" line in the docker-compose.yml file if you are not using an ARM processor on your PC.
     - Comment line: A6_CONTRIBUTORS_AUTHZ_CLIENT_SECRET: ${A6_INFRA_A6_CONTRIBUTORS_AUTHZ_CLIENT_SECRET}
 
-6. *Run Docker-Compose:*
+6. *Run docker-compose-local:*
     - Execute the following commands to build and run the Docker containers:
       ```sh
       docker-compose build
