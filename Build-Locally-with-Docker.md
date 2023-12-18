@@ -40,7 +40,7 @@ Install the following resources:
       git clone https://github.com/AngoraSix/build.parent-pom.spring-kotlin.git parent-poms/parent-pom-spring-kotlin
       git clone https://github.com/AngoraSix/commons.core.git LIBRARIES/commons/commons.core
       git clone https://github.com/AngoraSix/infra.git infra                           
-      git clone https://github.com/AngoraSix/front.AindaNow.git front
+      git clone https://github.com/AngoraSix/front.AindaNow.git front/AindaNow
       git clone https://github.com/AngoraSix/projects.core.git projects/core         
       git clone https://github.com/AngoraSix/projects.presentations projects/presentations          
       git clone https://github.com/AngoraSix/clubs.git clubs                       
