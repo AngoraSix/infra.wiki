@@ -69,8 +69,8 @@ Install the following resources:
 6. *Run docker-compose-local:*
     - Execute the following commands to build and run the Docker containers:
       ```sh
-      docker-compose build
-      docker-compose up
+      docker-compose -f docker-compose-local.yml build
+      docker-compose -f docker-compose-local.yml up
       ```
       
     - Note that this process may take some time.
