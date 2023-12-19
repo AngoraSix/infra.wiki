@@ -10,11 +10,11 @@ Make sure you have the following programs installed before getting started:
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
 Install the following resources:
-1. *Install Maven:* (v3.9.6)
+1. *Install Maven:* (v3.9.x)
    - Download Maven from [the official website](https://maven.apache.org/download.cgi).
    - Add the /bin folder to your system's PATH.
 
-2. *Install Node and npm:* (v18.18.0)
+2. *Install Node and npm:* (v18.18.x)
    - Install Node.js and npm from [the official website](https://nodejs.org/).
 
 3. *Install Docker and docker-compose:*
@@ -27,7 +27,7 @@ Install the following resources:
 5. *Install Kotlin:* (usually is installed with intellij)
    - Follow the instructions in the [official Kotlin documentation](https://kotlinlang.org/docs/tutorials/command-line.html) to install Kotlin.
 
-6. *Install Go:* (go1.21.5)
+6. *Install Go:* (go1.21.x)
    - Follow the instructions in [the official Go documentation](https://golang.org/doc/install) to install Go.
 
 ## Installation Steps :clipboard:
