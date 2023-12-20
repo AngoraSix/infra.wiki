@@ -1,5 +1,3 @@
-# Build Locally with Docker
-
 Follow the steps below to set up and run the project in your development environment using Docker.
 
 ## Prerequisites :hammer_and_pick:
@@ -9,19 +7,19 @@ Make sure you have the following programs installed before getting started:
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
-Install the following resources:
-1. *Install Maven:* (v3.9.x)
+Install the following resources (Windows):
+1. *Install Maven:* (>3.x)
    - Download Maven from [the official website](https://maven.apache.org/download.cgi).
    - Add the /bin folder to your system's PATH.
 
-2. *Install Node and npm:* (v18.18.x)
+2. *Install Node and npm:* (>18.x)
    - Install Node.js and npm from [the official website](https://nodejs.org/).
 
 3. *Install Docker and docker-compose:*
    - Follow the instructions in [the official documentation](https://docs.docker.com/get-docker/) to install Docker.
    - Installing Docker Desktop might be useful.
 
-4. *Install Java and JDK:* (jdk-21)
+4. *Install Java and JDK:* (>jdk-17)
    - Download and install Java and JDK from [Oracle](https://www.oracle.com/java/technologies/javase-downloads.html).
 
 5. *Install Kotlin:* (usually is installed with intellij)
@@ -29,6 +27,8 @@ Install the following resources:
 
 6. *Install Go:* (go1.21.x)
    - Follow the instructions in [the official Go documentation](https://golang.org/doc/install) to install Go.
+
+For Linux or macOS you can add this packages with your pachage manager (apt, pacman, etc).
 
 ## Installation Steps :clipboard:
 
@@ -51,20 +51,21 @@ Install the following resources:
 
 2. *Open Development Environment:*
    - Open Visual Studio Code and load the "front" and "infra" projects into a new workspace.
-   - Open IntelliJ IDEA and add the other projects as modules into a new project. (file->new->module from existing sources-> maven)
+   - Open IntelliJ IDEA and add the other projects *(except Media)* as modules into a new project (file->new->module from existing sources-> maven)
+   - media project is usually managed in a separate workspace in vscode, as it uses Golang.
 
-3. *Create JAR Files:*
+3. *Create JAR Files:* **(step probably deprecated in the future)**
    - From the root of each module, "clubs," "contributors," and "gateway," run the following command to build the .jar file:
      ```sh
      mvn package
      ```
 
 4. *Add .env File:*
+    - Request the .env file with the suitable setup for the local environment to other Devs
     - Add the .env file to the "infra" directory.
 
-5. *Configure Docker-Compose:*
-    - Comment out the "platform" line in the docker-compose.yml file if you are not using an ARM processor on your PC.
-    - Comment line: A6_CONTRIBUTORS_AUTHZ_CLIENT_SECRET: ${A6_INFRA_A6_CONTRIBUTORS_AUTHZ_CLIENT_SECRET}
+5. *Configure Docker-Compose:* **(step probably deprecated in the future)**
+    - Comment out the "platform" line in the docker-compose.yml file if you are not using an ARM processor on your PC. 
 
 6. *Run docker-compose-local:*
     - Execute the following commands to build and run the Docker containers:
