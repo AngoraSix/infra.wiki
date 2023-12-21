@@ -42,7 +42,8 @@ For Linux or macOS you can add this packages with your pachage manager (apt, pac
       git clone https://github.com/AngoraSix/infra.git infra                           
       git clone https://github.com/AngoraSix/front.AindaNow.git front/AindaNow
       git clone https://github.com/AngoraSix/projects.core.git projects/core         
-      git clone https://github.com/AngoraSix/projects.presentations projects/presentations          
+      git clone https://github.com/AngoraSix/projects.presentations projects/presentations
+      git clone https://github.com/AngoraSix/projects-management.core.git projects/mgmt/core          
       git clone https://github.com/AngoraSix/clubs.git clubs                       
       git clone https://github.com/AngoraSix/contributors.git contributors
       git clone https://github.com/AngoraSix/gateway.git gateway
