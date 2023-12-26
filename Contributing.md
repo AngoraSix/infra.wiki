@@ -1,3 +1,4 @@
+# Repo Management
 To contribute to the project follow this steps:
 
 1. Clone the repo
@@ -24,5 +25,14 @@ git commit -m "Trello-{trello_code}: Your descriptive commit message"
     * Ensure the base branch is the appropriate one (e.g., main).
     * Provide a clear title and description for your pull request.
 
-
+# Workflow
+For working locally with docker containers, you can try the following workflow:
+- start services in docker containers
+- develop your feature
+- compile the package if necessary (mvn package)
+- stop container of the edited service
+- build stopped container
+- start it again
+- try feature
+- remember to test your code
 
