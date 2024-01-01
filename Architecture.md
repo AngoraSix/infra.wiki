@@ -11,9 +11,9 @@
 <li>
 <a href="#Projects">Projects</a>
 <ul>
-<li><a href="#Project Core">Project Core</a></li>
-<li><a href="#Project Presentations">Project Presentations</a></li>
-<li><a href="#Project Management">Project Management</a></li>
+<li><a href="#Project-Core">Project Core</a></li>
+<li><a href="#Project-Presentations">Project Presentations</a></li>
+<li><a href="#Project-Management">Project Management</a></li>
 </ul>
 </li>
 </ul>
