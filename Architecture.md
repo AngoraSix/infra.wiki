@@ -36,5 +36,16 @@
 #### Project Management
 #### Project Presentations
 ## Frontend
+
+**Routes** 
+
+Built with Next.js, pages structure. The routes are embedded into the pages directory. Each route uses de necessary components from the components directory. 
+
+**Components** 
+
+In the components directory each component has a component.container.js and a component.component.js. The container has all the logic (hooks, API calls etc) while the component has all the jsx content and styling. 
+
+** API **
+
 ### AindaNow
 ### AngoraSix
