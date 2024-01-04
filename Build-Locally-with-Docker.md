@@ -56,7 +56,7 @@ For Linux or macOS you can add this packages with your pachage manager (apt, pac
    - media project is usually managed in a separate workspace in vscode, as it uses Golang.
 
 3. *Create JAR Files:* **(step probably deprecated in the future)**
-   - From the root of each module, "clubs," "contributors," and "gateway," run the following command to build the .jar file:
+   - From the root of each module, "clubs", "contributors", "projects.management.core", "projects.presentations", "projects.core", and "gateway" run the following command to build the .jar file:
      ```sh
      mvn package
      ```
