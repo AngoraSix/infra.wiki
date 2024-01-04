@@ -79,7 +79,7 @@ For Linux or macOS you can add this packages with your pachage manager (apt, pac
 
     - if you are running in mac or an arm64 based system you should use docker-compose-local.mac.yml file instead
     - [optional] you can try using docker-compose-local.full.yml, this will compile java packages for you but takes longer to start processes.
-    - [optional] you can use docker-compose-local-linux.yml, this will run services directly in your host network. This will allow you to run services with docker and also in your IDE. In this case the recommended workflow is to run the services you are making changes in your IDE and run the other ones in docker, this will allow a faster development since you don't need to rebuild the docker image. Example:
+    - [optional] you can use docker-compose-local-linux.yml (only works for linux), this will run services directly in your host network. This will allow you to run services with docker and also in your IDE. In this case the recommended workflow is to run the services you are making changes in your IDE and run the other ones in docker, this will allow a faster development since you don't need to rebuild the docker image. Example:
       ```sh
       docker-compose -f docker-compose-local.yml up -d
       docker-compose -f docker-compose-local.yml down front.aindanow
