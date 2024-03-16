@@ -48,6 +48,8 @@ For Linux or macOS you can add this packages with your pachage manager (apt, pac
       git clone https://github.com/AngoraSix/contributors.git contributors
       git clone https://github.com/AngoraSix/gateway.git gateway
       git clone https://github.com/AngoraSix/media.git media
+      git clone https://github.com/AngoraSix/events.git notifications
+      git clone https://github.com/AngoraSix/notifications.git events
       ```
 
 2. *Open Development Environment:*
