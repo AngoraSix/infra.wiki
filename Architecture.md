@@ -8,6 +8,8 @@
 <li><a href="#Contributors">Contributors</a></li>
 <li><a href="#Gateway">Gateway</a></li>
 <li><a href="#Clubs">Clubs</a></li>
+<li><a href="#Events">Events</a></li>
+<li><a href="#Notifications">Notifications</a></li>
 <li>
 <a href="#Projects">Projects</a>
 <ul>
