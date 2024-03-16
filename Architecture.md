@@ -31,6 +31,8 @@
 ### Contributors
 ### Gateway
 ### Clubs
+### Events
+### Notifications
 ### Projects
 #### Project Core
 #### Project Management
