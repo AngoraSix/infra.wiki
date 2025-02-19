@@ -35,21 +35,46 @@ For Linux or macOS you can add this packages with your pachage manager (apt, pac
 1. *Clone Repositories:*
    - Clone all the repositories from this project, respect directory structure:
       ```sh           
-      git clone https://github.com/AngoraSix/build.parent-pom.kotlin.git parent-poms/parent-pom-kotlin         
-      git clone https://github.com/AngoraSix/build.parent-pom.spring-java.git parent-poms/parent-pom-spring-java   
-      git clone https://github.com/AngoraSix/build.parent-pom.spring-kotlin.git parent-poms/parent-pom-spring-kotlin
-      git clone https://github.com/AngoraSix/commons.core.git LIBRARIES/commons/commons.core
-      git clone https://github.com/AngoraSix/infra.git infra                           
-      git clone https://github.com/AngoraSix/front.AindaNow.git front/AindaNow
-      git clone https://github.com/AngoraSix/projects.core.git projects/core         
-      git clone https://github.com/AngoraSix/projects.presentations projects/presentations
-      git clone https://github.com/AngoraSix/projects-management.core.git projects/mgmt/core          
-      git clone https://github.com/AngoraSix/clubs.git clubs                       
-      git clone https://github.com/AngoraSix/contributors.git contributors
-      git clone https://github.com/AngoraSix/gateway.git gateway
-      git clone https://github.com/AngoraSix/media.git media
-      git clone https://github.com/AngoraSix/events.git notifications
-      git clone https://github.com/AngoraSix/notifications.git events
+      mkdir -p angorasix
+      cd angorasix
+      cd angorasix
+      git clone git@github.com:AngoraSix/build.parent-pom.kotlin.git parent-poms/parent-pom-kotlin         
+      git clone git@github.com:AngoraSix/build.parent-pom.spring-java.git parent-poms/parent-pom-spring-java   
+      git clone git@github.com:AngoraSix/build.parent-pom.spring-kotlin.git parent-poms/parent-pom-spring-kotlin
+      git clone git@github.com:AngoraSix/commons.core.git LIBRARIES/commons/commons.core
+      git clone git@github.com:AngoraSix/infra.git infra                           
+      git clone git@github.com:AngoraSix/front.AngoraSix.git front/AngoraSix
+      git clone git@github.com:AngoraSix/front.AindaNow.git front/AindaNow
+      git clone git@github.com:AngoraSix/projects.core.git projects/core         
+      git clone git@github.com:AngoraSix/projects.presentations projects/presentations
+      git clone git@github.com:AngoraSix/projects-management.core.git projects/mgmt/core          
+      git clone git@github.com:AngoraSix/projects-management.integrations.git projects/mgmt/integrations 
+      git clone git@github.com:AngoraSix/projects-management.tasks.git projects/mgmt/tasks
+      git clone git@github.com:AngoraSix/clubs.git clubs                       
+      git clone git@github.com:AngoraSix/contributors.git contributors
+      git clone git@github.com:AngoraSix/gateway.git gateway
+      git clone git@github.com:AngoraSix/media.git media
+      git clone git@github.com:AngoraSix/events.git notifications
+      git clone git@github.com:AngoraSix/notifications.git events
+      git clone git@github.com:AngoraSix/messaging.git messaginggit clone git@github.com:AngoraSix/build.parent-pom.kotlin.git parent-poms/parent-pom-kotlin         
+      git clone git@github.com:AngoraSix/build.parent-pom.spring-java.git parent-poms/parent-pom-spring-java   
+      git clone git@github.com:AngoraSix/build.parent-pom.spring-kotlin.git parent-poms/parent-pom-spring-kotlin
+      git clone git@github.com:AngoraSix/commons.core.git LIBRARIES/commons/commons.core
+      git clone git@github.com:AngoraSix/infra.git infra                           
+      git clone git@github.com:AngoraSix/front.AngoraSix.git front/AngoraSix
+      git clone git@github.com:AngoraSix/front.AindaNow.git front/AindaNow
+      git clone git@github.com:AngoraSix/projects.core.git projects/core         
+      git clone git@github.com:AngoraSix/projects.presentations projects/presentations
+      git clone git@github.com:AngoraSix/projects-management.core.git projects/mgmt/core          
+      git clone git@github.com:AngoraSix/projects-management.integrations.git projects/mgmt/integrations 
+      git clone git@github.com:AngoraSix/projects-management.tasks.git projects/mgmt/tasks
+      git clone git@github.com:AngoraSix/clubs.git clubs                       
+      git clone git@github.com:AngoraSix/contributors.git contributors
+      git clone git@github.com:AngoraSix/gateway.git gateway
+      git clone git@github.com:AngoraSix/media.git media
+      git clone git@github.com:AngoraSix/events.git notifications
+      git clone git@github.com:AngoraSix/notifications.git events
+      git clone git@github.com:AngoraSix/messaging.git messaging
       ```
 
 2. *Open Development Environment:*
