@@ -17,8 +17,9 @@ git checkout -b Trello-{trello_code}_{name}
 ```sh
 git commit -m "Trello-{trello_code}: Your descriptive commit message"
 ```
-5. Push changes
-6. Create pull request
+5. For spring projects, run `mvn clean && mvn verify` to check for a successful build. It's recommended to install ktlint to autoformat the project with `ktlint --format` (see [ktlint](https://pinterest.github.io/ktlint/latest/install/cli/#download-and-verification)).
+6. Push changes
+7. Create pull request
     * Go to the original repository on GitHub.
     * Click on "New Pull Request."
     * Select your branch in the "Compare" dropdown.
