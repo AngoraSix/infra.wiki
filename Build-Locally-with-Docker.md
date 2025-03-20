@@ -28,7 +28,14 @@ Install the following resources (Windows):
 6. *Install Go:* (go1.21.x)
    - Follow the instructions in [the official Go documentation](https://golang.org/doc/install) to install Go.
 
-For Linux or macOS you can add this packages with your pachage manager (apt, pacman, etc).
+7. *Setup IntelliJ Coding Style*:
+   - `Preferences > Editor > Code Style > Kotlin > (Gear Icon) > Import Scheme > IntelliJ IDEA code style > (search for infra/resources/dev-settings/kotlin XML file`
+
+   - Then setup [Ktlint Plugin](https://pinterest.github.io/ktlint/latest/install/setup/) (in `distract free` mode) 
+
+
+
+For Linux or macOS you can add these packages with your package manager (apt, pacman, etc).
 
 ## Installation Steps :clipboard:
 
