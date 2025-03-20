@@ -17,7 +17,14 @@ git checkout -b Trello-{trello_code}_{name}
 ```sh
 git commit -m "Trello-{trello_code}: Your descriptive commit message"
 ```
-5. For spring projects, run `mvn clean && mvn verify` to check for a successful build. It's recommended to install ktlint to autoformat the project with `ktlint --format` (see [ktlint](https://pinterest.github.io/ktlint/latest/install/cli/#download-and-verification)).
+5. For spring projects, run `mvn clean && mvn verify` to check for a successful build before pushing changes. 
+
+> [!TIP]
+> To just run ktlint checks `mvn antrun:run@ktlint`.
+
+> [!TIP]
+> To fix formattig `mvn antrun:run@ktlint-format`.
+
 6. Push changes
 7. Create pull request
     * Go to the original repository on GitHub.
