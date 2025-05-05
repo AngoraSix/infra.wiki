@@ -44,7 +44,6 @@ For Linux or macOS you can add these packages with your package manager (apt, pa
       ```sh           
       mkdir -p angorasix
       cd angorasix
-      cd angorasix
       git clone git@github.com:AngoraSix/build.parent-pom.kotlin.git parent-poms/parent-pom-kotlin         
       git clone git@github.com:AngoraSix/build.parent-pom.spring-java.git parent-poms/parent-pom-spring-java   
       git clone git@github.com:AngoraSix/build.parent-pom.spring-kotlin.git parent-poms/parent-pom-spring-kotlin
@@ -57,6 +56,7 @@ For Linux or macOS you can add these packages with your package manager (apt, pa
       git clone git@github.com:AngoraSix/projects-management.core.git projects/mgmt/core          
       git clone git@github.com:AngoraSix/projects-management.integrations.git projects/mgmt/integrations 
       git clone git@github.com:AngoraSix/projects-management.tasks.git projects/mgmt/tasks
+      git clone git@github.com:AngoraSix/projects-management.accounting.git projects/mgmt/accounting
       git clone git@github.com:AngoraSix/clubs.git clubs                       
       git clone git@github.com:AngoraSix/contributors.git contributors
       git clone git@github.com:AngoraSix/gateway.git gateway
